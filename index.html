@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منسق ألوان الملابس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 منسق ألوان الملابس</h1>
+            <p>اختر الألوان لتحصل على تنسيقات متناسقة</p>
+        </header>
+
+        <div class="color-picker-section">
+            <div class="color-input-group">
+                <label>اللون الأساسي:</label>
+                <input type="color" id="primaryColor" value="#4A90E2">
+                <span class="color-hex" id="primaryHex">#4A90E2</span>
+            </div>
+
+            <div class="color-input-group">
+                <label>اللون الثانوي:</label>
+                <input type="color" id="secondaryColor" value="#F5A623">
+                <span class="color-hex" id="secondaryHex">#F5A623</span>
+            </div>
+
+            <button id="generateBtn" class="generate-btn">✨ اقتراح تنسيقات</button>
+        </div>
+
+        <div class="color-palettes" id="colorPalettes">
+            <!-- سيتم إضافة التنسيقات هنا بواسطة JavaScript -->
+        </div>
+
+        <div class="color-rules">
+            <h2>قواعد تنسيق الألوان</h2>
+            <div class="rules-grid">
+                <div class="rule-card" data-rule="monochromatic">
+                    <h3>أحادي اللون</h3>
+                    <p>درجات مختلفة من اللون نفسه</p>
+                    <div class="rule-example" id="monoExample"></div>
+                </div>
+                <div class="rule-card" data-rule="complementary">
+                    <h3>مكمل</h3>
+                    <p>ألوان متقابلة على عجلة الألوان</p>
+                    <div class="rule-example" id="compExample"></div>
+                </div>
+                <div class="rule-card" data-rule="analogous">
+                    <h3>متجاور</h3>
+                    <p>ألوان متجاورة على عجلة الألوان</p>
+                    <div class="rule-example" id="anaExample"></div>
+                </div>
+                <div class="rule-card" data-rule="triadic">
+                    <h3>ثلاثي</h3>
+                    <p>ثلاثة ألوان متباعدة بشكل متساو</p>
+                    <div class="rule-example" id="triExample"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="outfit-suggestions">
+            <h2>اقتراحات إطلالات</h2>
+            <div class="outfit-grid" id="outfitSuggestions">
+                <!-- سيتم إضافة الاقتراحات هنا -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
